@@ -36,6 +36,7 @@ describe('ifElse', () => {
     ifElse(condition, first, second);
 
     expect(second).toHaveBeenCalledTimes(1);
+    expect(second).toHaveBeenCalledWith();
     expect(first).not.toHaveBeenCalled();
   });
 
